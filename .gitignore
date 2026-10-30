@@ -1,0 +1,15 @@
+# Private source media: never commit unredacted certificates.
+/reference-assets/
+/node_modules/
+/dist/
+/.tools/
+/.qa/
+/.vercel/
+*.local
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+npm-debug.log*
+.DS_Store
+Thumbs.db

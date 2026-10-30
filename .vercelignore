@@ -1,0 +1,5 @@
+reference-assets/
+.tools/
+.qa/
+node_modules/
+.git/
